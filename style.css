@@ -1,0 +1,86 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #e6f7ff;        /* light sky blue */
+    color: #003049;             /* dark blue text */
+    padding: 30px;
+}
+
+/* Headings */
+h2 {
+    color: #0077b6;             /* sky blue heading */
+    text-align: center;
+}
+
+/* Form box */
+form {
+    background: #d0efff;        /* soft sky blue */
+    padding: 20px;
+    border-radius: 15px;
+    width: 400px;
+    margin: 0 auto 30px auto;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* Inputs */
+input[type="text"],
+input[type="email"] {
+    width: 95%;
+    padding: 8px;
+    border-radius: 10px;
+    border: 1px solid #90dbf4;  /* sky blue border */
+}
+
+/* Buttons */
+button {
+    background: #48cae4;        /* sky blue button */
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #0077b6;        /* darker blue on hover */
+}
+
+/* Table */
+table {
+    margin: auto;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+th {
+    background: #90dbf4;        /* sky blue header */
+    color: #003049;
+    padding: 12px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+}
+
+/* Links */
+a {
+    color: #0077b6;             /* sky blue links */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Footer line */
+hr {
+    border: none;
+    height: 2px;
+    background: #90dbf4;        /* sky blue line */
+    margin: 30px 0;
+}
